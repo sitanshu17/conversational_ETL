@@ -1,0 +1,16 @@
+Customer ID,First Name,Last Name,Email,Phone,Country,Region,Signup Date,Total Purchases,Last Purchase Date,Is Active,Loyalty Tier
+CUST001,Alice,Johnson,alice@email.com,+1-555-0101,United States,North America,2025-06-15,5,2026-02-04,true,Gold
+CUST002,Bob,Smith,bob@email.com,+44-555-0102,United Kingdom,Europe,2025-07-20,3,2026-01-30,true,Silver
+CUST003,Charlie,Brown,charlie@email.com,+81-555-0103,Japan,Asia,2025-05-10,8,2026-01-28,false,Platinum
+CUST004,Diana,Prince,diana@email.com,+1-555-0104,Canada,North America,2025-08-12,6,2026-02-03,true,Gold
+CUST005,Eve,Wilson,eve@email.com,+33-555-0105,France,Europe,2025-04-25,4,2026-01-24,true,Silver
+CUST006,Frank,Miller,frank@email.com,+55-555-0106,Brazil,South America,2025-09-30,2,2026-01-20,false,Bronze
+CUST007,Grace,Lee,grace@email.com,+86-555-0107,China,Asia,2025-03-14,12,2026-02-01,true,Platinum
+CUST008,Henry,Adams,henry@email.com,+1-555-0108,United States,North America,2025-10-22,7,2026-02-02,true,Gold
+CUST009,Iris,Chen,iris@email.com,+65-555-0109,Singapore,Asia,2025-02-08,9,2026-01-27,false,Gold
+CUST010,Jack,Davis,jack@email.com,+44-555-0110,United Kingdom,Europe,2025-11-05,3,2026-01-25,true,Silver
+CUST011,Kate,Murphy,kate@email.com,+1-555-0111,United States,North America,2025-01-30,15,2026-02-04,true,Platinum
+CUST012,Leo,Martinez,leo@email.com,+34-555-0112,Spain,Europe,2025-07-18,5,2026-01-22,true,Gold
+CUST013,Mia,Anderson,mia@email.com,+49-555-0113,Germany,Europe,2025-06-12,6,2026-01-26,false,Silver
+CUST014,Noah,Taylor,noah@email.com,+61-555-0114,Australia,Asia,2025-12-01,4,2026-02-03,true,Bronze
+CUST015,Olivia,White,olivia@email.com,+1-555-0115,United States,North America,2025-05-20,11,2026-01-29,true,Platinum

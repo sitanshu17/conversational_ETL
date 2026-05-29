@@ -1,0 +1,21 @@
+SKU,Product Name,Category,Stock Level,Reorder Level,Last Restocked,Cost Price,Sale Price,Warehouse Location,Is Available
+SKU-001,Laptop Pro 15,Electronics,45,20,2026-02-20,899.99,1299.99,WH-A-01,true
+SKU-002,USB-C Cable,Accessories,150,50,2026-02-15,5.99,19.99,WH-B-03,true
+SKU-003,Wireless Mouse,Peripherals,80,30,2026-02-10,12.99,34.99,WH-A-02,true
+SKU-004,Mechanical Keyboard,Peripherals,35,15,2026-02-18,45.99,89.99,WH-C-01,true
+SKU-005,Monitor 4K 27in,Electronics,12,5,2026-02-22,299.99,449.99,WH-A-01,true
+SKU-006,Laptop Stand,Accessories,120,40,2026-02-12,15.99,29.99,WH-B-02,false
+SKU-007,Webcam HD,Peripherals,55,20,2026-02-14,42.99,79.99,WH-B-01,true
+SKU-008,Desk Lamp LED,Office,200,75,2026-02-08,12.99,24.99,WH-C-02,false
+SKU-009,Phone Stand,Accessories,165,60,2026-02-19,6.99,15.99,WH-B-03,true
+SKU-010,External SSD 1TB,Electronics,38,12,2026-02-21,89.99,159.99,WH-A-03,true
+SKU-011,Headphones Pro,Audio,42,18,2026-02-17,99.99,199.99,WH-C-01,true
+SKU-012,Desk Pad,Office,210,80,2026-02-09,6.99,12.99,WH-C-03,true
+SKU-013,USB Hub 7-Port,Accessories,95,35,2026-02-13,18.99,34.99,WH-B-02,false
+SKU-014,Portable Charger,Electronics,125,45,2026-02-16,28.99,49.99,WH-A-02,true
+SKU-015,Cable Organizer,Accessories,300,100,2026-02-11,4.99,9.99,WH-B-01,false
+SKU-016,Monitor Arm,Office,28,10,2026-02-19,49.99,89.99,WH-C-02,true
+SKU-017,Keyboard Wrist Rest,Accessories,140,50,2026-02-14,8.99,19.99,WH-B-03,true
+SKU-018,HDMI Cable,Accessories,200,70,2026-02-12,3.99,9.99,WH-B-02,true
+SKU-019,Cooling Pad,Accessories,65,25,2026-02-20,28.99,49.99,WH-A-03,true
+SKU-020,Ergonomic Chair,Office,8,3,2026-02-22,199.99,299.99,WH-C-01,false

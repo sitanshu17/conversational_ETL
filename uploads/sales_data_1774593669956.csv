@@ -1,0 +1,21 @@
+Order ID,Product Name,Category,Quantity,Price Per Unit,Total Amount,Order Date,Customer Name,Region,Payment Status,Is Shipped
+ORD001,Laptop Pro 15,Electronics,2,1299.99,2599.98,2026-01-15,Alice Johnson,North America,Completed,true
+ORD002,USB-C Cable,Accessories,5,19.99,99.95,2026-01-16,Bob Smith,Europe,Completed,yes
+ORD003,Wireless Mouse,Peripherals,10,34.99,349.90,2026-01-17,Charlie Brown,Asia,Pending,false
+ORD004,Mechanical Keyboard,Peripherals,3,89.99,269.97,2026-01-18,Diana Prince,North America,Completed,1
+ORD005,Monitor 4K 27in,Electronics,1,449.99,449.99,2026-01-19,Eve Wilson,Europe,Completed,yes
+ORD006,Laptop Stand,Accessories,15,29.99,449.85,2026-01-20,Frank Miller,South America,Pending,no
+ORD007,Webcam HD,Peripherals,8,79.99,639.92,2026-01-21,Grace Lee,Asia,Completed,true
+ORD008,Desk Lamp LED,Office,20,24.99,499.80,2026-01-22,Henry Adams,North America,Completed,false
+ORD009,Phone Stand,Accessories,12,15.99,191.88,2026-01-23,Iris Chen,Europe,Pending,false
+ORD010,External SSD 1TB,Electronics,4,159.99,639.96,2026-01-24,Jack Davis,Asia,Completed,true
+ORD011,Headphones Pro,Audio,6,199.99,1199.94,2026-01-25,Kate Murphy,North America,Completed,true
+ORD012,Desk Pad,Office,25,12.99,324.75,2026-01-26,Leo Martinez,South America,Pending,false
+ORD013,USB Hub 7-Port,Accessories,9,34.99,314.91,2026-01-27,Mia Anderson,Europe,Completed,true
+ORD014,Portable Charger,Electronics,14,49.99,699.86,2026-01-28,Noah Taylor,Asia,Completed,true
+ORD015,Cable Organizer,Accessories,30,9.99,299.70,2026-01-29,Olivia White,North America,Completed,true
+ORD016,Monitor Arm,Office,5,89.99,449.95,2026-01-30,Peter Johnson,Europe,Pending,false
+ORD017,Keyboard Wrist Rest,Accessories,18,19.99,359.82,2026-02-01,Quinn Lee,Asia,Completed,true
+ORD018,HDMI Cable,Accessories,22,9.99,219.78,2026-02-02,Rachel Smith,South America,Completed,false
+ORD019,Cooling Pad,Accessories,7,49.99,349.93,2026-02-03,Samuel Brown,North America,Completed,true
+ORD020,Ergonomic Chair,Office,2,299.99,599.98,2026-02-04,Tina Wilson,Europe,Pending,false
